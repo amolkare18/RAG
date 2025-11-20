@@ -8,6 +8,6 @@ wheels/
 
 # Virtual environments
 .venv
-
+.env
 notebook/data/vector_store/chroma.sqlite3
 notebook/data/vector_store
